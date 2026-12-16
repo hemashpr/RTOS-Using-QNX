@@ -8,10 +8,10 @@
 
 | Item | Details |
 |------|---------|
-| Name | [Your name] |
-| Register Number | [Your register number] |
-| Project Title | [Your mini project title] |
-| Target Platform | [VMware Virtual Machine / Raspberry Pi / Other] |
+| Name | [Hemash K] |
+| Register Number | [212225050015] |
+| Project Title | [Real Time Inertial Sensing System For An EADI ] |
+| Target Platform | [Raspberry Pi 5 ] |
 
 ---
 
