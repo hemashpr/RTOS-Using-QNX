@@ -1,0 +1,23 @@
+QNX Neutrino EADI - Real-Time Inertial Sensing System
+
+[SYS] OS: QNX Neutrino (Microkernel)
+[SYS] I2C Bus: /dev/i2c1 (MPU6500=0x68 | BMP280=0x76)
+[SYS] Acquisition Target: 100 Hz | Telemetry Target: 25 Hz
+[SYS] Mutexes initialized with PTHREAD_PRIO_INHERIT (Priority Inheritance)
+
+[RTOS] SUPERVISOR  : Requested SCHED_FIFO prio=233 -> Actual SCHED_FIFO prio=233 [OK]
+[SUP] QNX Channel/Pulse established. Watchdog timer armed (250 ms).
+[RTOS] ACQUISITION : Requested SCHED_FIFO prio=243 -> Actual SCHED_FIFO prio=243 [OK]
+[RESMGR] Read-only status node active: /dev/eadi_status
+[RTOS] TELEMETRY   : Requested SCHED_FIFO prio=223 -> Actual SCHED_FIFO prio=223 [OK]
+[TX] Connected to Dashboard TCP server.
+
+[ACQ] Calibration Step 1/2: Keep MPU6500 stationary for gyro bias (2 sec)...
+[ACQ] Calibration Step 2/2: Keep platform level for accelerometer reference (1 sec)...
+[ACQ] Calibration complete. Entering main acquisition loop (100 Hz).
+
+[METRICS] Period: 10.00-10.97 ms | Wake Jitter: 0.97 ms | Exec: 1.96 ms
+          Misses: 0 | Watchdog: OK | TX: 20 pkts | Errors [MPU: 0, BMP: 0, TCP: 0]
+[METRICS] Period: 10.00-10.97 ms | Wake Jitter: 0.97 ms | Exec: 1.96 ms
+          Misses: 0 | Watchdog: OK | TX: 45 pkts | Errors [MPU: 0, BMP: 0, TCP: 0]
+[METRICS] Period: 10.00-10.97 ms | Wake Jitter: 0.97 ms | Exec: 1.54 ms
