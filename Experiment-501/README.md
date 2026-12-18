@@ -139,7 +139,7 @@ The image is a supplied runtime capture. Its visible receiver-side values are do
 
 ### 1. Configure the target network address
 
-In `src/qnx_attitude.c`, set `DASH_IP` to the Windows host's reachable IP address. The source currently contains `10.0.0.1` as its configured host address. Ensure the target and host can communicate and that inbound TCP port `8080` is allowed by the host firewall.
+In `Experiment-501/src/qnx_attitude.c`, set `DASH_IP` to the Windows host's reachable IP address. The source currently contains `10.0.0.1` as its configured host address. Ensure the target and host can communicate and that inbound TCP port `8080` is allowed by the host firewall.
 
 ### 2. Start the host dashboard
 
@@ -147,7 +147,7 @@ On the Windows host, install Python 3 and run:
 
 ```powershell
 py -m pip install pygame-ce
-py host/eadi.py
+py Experiment-501/host/eadi.py
 ```
 
 The dashboard opens a TCP listener on `0.0.0.0:8080` and waits for the QNX target to connect.
@@ -157,7 +157,7 @@ The dashboard opens a TCP listener on `0.0.0.0:8080` and waits for the QNX targe
 Open the project in QNX Momentics or use the QNX SDP command-line environment configured for the Raspberry Pi 5 target. A representative build command is:
 
 ```sh
-qcc -Wall -Wextra -O2 -o qnx_attitude src/qnx_attitude.c -lm -lsocket
+qcc -Wall -Wextra -O2 -o qnx_attitude Experiment-501/src/qnx_attitude.c -lm -lsocket
 ```
 
 Select the correct compiler target variant and BSP/toolchain for the installed QNX image. The command above is a starting point; the target variant is installation-specific.
@@ -185,3 +185,9 @@ The project implements a QNX-based inertial attitude-monitoring prototype with p
 - No magnetometer is fitted, so absolute yaw/heading is not estimated.
 - The supplied observations do not establish sensor accuracy against a calibrated reference.
 - Timing observations are limited to the supplied console excerpt; a longer, repeatable measurement campaign is still required.
+
+## Source-of-truth and evidence note
+
+The implementation and packet schema in this experiment are defined by the files in this folder. The QNX target emits the nine-field `CSV-9F` record documented above; the dashboard in `host/eadi.py` must be used with this target version. The separate [QNX-Real-Time-Attitude-System repository](https://github.com/hemashpr/QNX-Real-Time-Attitude-System) is a smaller reference implementation with a different packet schema and is not a drop-in substitute.
+
+The console excerpt and dashboard screenshot are recorded observations, not a substitute for a repeatable validation campaign. Extended accuracy, stability, timing-distribution and fault-injection tests remain pending.
