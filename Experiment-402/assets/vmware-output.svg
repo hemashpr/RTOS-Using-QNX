@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="864" viewBox="0 0 1536 864">
+<title>Experiment 402 VMware-style QNX console output, illustrative mockup</title>
+<rect width="1536" height="864" fill="#161616"/><rect width="1536" height="29" fill="#252525"/>
+<circle cx="12" cy="14" r="5" fill="#4b91c8"/><text x="29" y="19" fill="#e2e2e2" font-family="Arial" font-size="14">vm1 - VMware Workstation</text>
+<text x="1416" y="19" fill="#bdbdbd" font-family="Arial" font-size="13">−   □   ×</text><rect y="29" width="1536" height="31" fill="#303030"/>
+<text x="11" y="49" fill="#ddd" font-family="Arial" font-size="13">File   Edit   View   VM   Tabs   Help</text><text x="232" y="49" fill="#c8c8c8" font-family="Arial" font-size="14">Ⅱ     ▣    ↶    ↻      ▥      ▣</text>
+<rect y="60" width="198" height="738" fill="#202020"/><rect y="60" width="198" height="26" fill="#2a2a2a"/>
+<text x="7" y="78" fill="#ddd" font-family="Arial" font-size="13">Library</text><text x="17" y="116" fill="#c6c6c6" font-family="Arial" font-size="13">⌕  Type here to search</text>
+<text x="13" y="158" fill="#d4d4d4" font-family="Arial" font-size="13">▾  My Computer</text><text x="44" y="180" fill="#c6c6c6" font-family="Arial" font-size="13">▸  Windows 11 x64</text><text x="44" y="202" fill="#fff" font-family="Arial" font-size="13">▶  vm1</text>
+<rect x="198" y="60" width="1338" height="738" fill="#000"/><rect x="204" y="64" width="73" height="28" rx="4" fill="#171717" stroke="#393939"/><text x="226" y="83" fill="#e5e5e5" font-family="Arial" font-size="13">vm1</text>
+<text x="1518" y="82" text-anchor="end" fill="#b7a46c" font-family="Arial" font-size="10.5" letter-spacing="1">ILLUSTRATIVE MOCKUP · NOT A LIVE VM CAPTURE</text>
+<text x="867" y="128" text-anchor="middle" fill="#777" font-family="Arial" font-size="12">Experiment-402: Interrupt Service Thread</text>
+<rect y="798" width="1536" height="24" fill="#262626"/><text x="5" y="815" fill="#c4c4c4" font-family="Arial" font-size="12">To direct input to this VM, click inside or press Ctrl+G.</text>
+<rect y="822" width="1536" height="42" fill="#171717"/><text x="14" y="848" fill="#e0e0e0" font-family="Arial" font-size="13">⊞   ◉   ▣   ▰</text><text x="1467" y="848" text-anchor="end" fill="#cfcfcf" font-family="Arial" font-size="12">ENG   08:13   19-12-26</text>
+<text x="580" y="339" fill="#d0d0d0" font-family="Courier New,monospace" font-size="14.2" xml:space="preserve"># ./ist_demo</text>
+<text x="580" y="359" fill="#d0d0d0" font-family="Courier New,monospace" font-size="14.2" xml:space="preserve">Waiting for interrupt...</text>
+<text x="580" y="379" fill="#d0d0d0" font-family="Courier New,monospace" font-size="14.2" xml:space="preserve">Interrupt received!</text>
+<text x="580" y="399" fill="#d0d0d0" font-family="Courier New,monospace" font-size="14.2" xml:space="preserve">Interrupt received!</text>
+<text x="580" y="419" fill="#d0d0d0" font-family="Courier New,monospace" font-size="14.2" xml:space="preserve">Interrupt received!</text>
+<text x="580" y="439" fill="#d0d0d0" font-family="Courier New,monospace" font-size="14.2" xml:space="preserve">#</text>
+</svg>
